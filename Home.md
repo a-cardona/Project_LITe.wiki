@@ -6,6 +6,8 @@
  <summary>SSM variables</summary> 
    <ui> 
     <li><a href="https://github.com/a-cardona/Project_LITe/wiki/MTES-variables">MTES variable link</a></li>
+    <li><a href="https://github.com/a-cardona/Project_LITe/wiki/OBJ-variables-(MTES)">OBJ(MTES) variable link</a></li>
+    <li><a href="https://github.com/a-cardona/Project_LITe/wiki/Misc-SSM-variables">Misc SSM variable link</a></li>
    </ui>
  </details> 
 
