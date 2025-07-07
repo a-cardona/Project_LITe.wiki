@@ -3,7 +3,7 @@
 ## SSM = Smartphone and Social Media use
  * What is SSM - 
 <details>
- <summary>SSM variable</summary> 
+ <summary>SSM variables</summary> 
    <ui> 
     <li><a href="https://github.com/a-cardona/Project_LITe/wiki/MTES-variables">MTES variable link</a></li>
    </ui>
