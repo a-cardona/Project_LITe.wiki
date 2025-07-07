@@ -71,68 +71,68 @@
 ### What is streaming? 
  * fill in here 
 <details> 
-<summary>More Info</summary> 
- <ul> 
-  <li> plug ins here </li> 
+  <summary>More Info</summary> 
+   <ul> 
+    <li> plug ins here </li> 
  </ul> 
 </details> 
 
-##checking 
+## checking 
 ### What is checking? 
  * fill in here 
 <details> 
-<summary>More Info</summary> 
- <ul> 
-  <li> plugins here </li> 
+  <summary>More Info</summary> 
+   <ul> 
+    <li> plugins here </li> 
  </ul>
 </details> 
 
-##posting  
+## posting  
 ### What is posting? 
  * fill in here 
 <details> 
-<summary>More Info</summary> 
- <ul> 
-  <li> plugins here </li> 
+  <summary>More Info</summary> 
+    <ul> 
+     <li> plugins here </li> 
  </ul>
 </details> 
 
-##timeonapp-sm 
+## timeonapp-sm 
 ### What is timeonapp-sm? 
  * fill in here 
 <details> 
-<summary>More Info</summary> 
- <ul> 
-  <li> plugins here </li> 
- </ul>
+ <summary>More Info</summary> 
+   <ul> 
+     <li> plugins here </li> 
+  </ul>
 </details> 
 
-##timeonapp-social 
+## timeonapp-social 
 ### What is timeonapp-social? 
  * fill in here 
 <details> 
-<summary>More Info</summary> 
- <ul> 
-  <li> plugins here </li> 
- </ul>
+ <summary>More Info</summary> 
+   <ul> 
+     <li> plugins here </li> 
+   </ul>
 </details> 
 
-##timeonapp-para 
+## timeonapp-para 
 ### What is timeonapp-para? 
  * fill in here 
 <details> 
-<summary>More Info</summary> 
- <ul> 
-  <li> plugins here </li> 
- </ul>
+ <summary>More Info</summary> 
+   <ul> 
+    <li> plugins here </li> 
+   </ul>
 </details> 
 
-##dailyphoneuse-sr 
+## dailyphoneuse-sr 
 ### What is dailyphoneuse-sr? 
  * fill in here 
 <details> 
-<summary>More Info</summary> 
- <ul> 
-  <li> plugins here </li> 
- </ul>
+  <summary>More Info</summary> 
+   <ul> 
+    <li> plugins here </li> 
+  </ul>
 </details> 
