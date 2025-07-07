@@ -50,5 +50,89 @@
 ## dgoe 
 ### What is dgoe?
  * A subscale of MTESxOBJ, dgoe is **Digital Overestimation** - taking the participants daily estimate and subtracting their objective estimate. 
+<details> 
+<summary>More Info</summary> 
+ <ul> 
+   <li> og article link is digital overestimation (edit this) </li> 
+ </ul> 
+</details> 
 
+## YU 
+### What is YU? 
+ * YU is years of use, This needs to be edited like crazy 
+<details> 
+<summary>More Info</summary> 
+ <ul> 
+  <li> plug ins here </li> 
+ </ul> 
+</details> 
 
+## streaming 
+### What is streaming? 
+ * fill in here 
+<details> 
+<summary>More Info</summary> 
+ <ul> 
+  <li> plug ins here </li> 
+ </ul> 
+</details> 
+
+##checking 
+### What is checking? 
+ * fill in here 
+<details> 
+<summary>More Info</summary> 
+ <ul> 
+  <li> plugins here </li> 
+ </ul>
+</details> 
+
+##posting  
+### What is posting? 
+ * fill in here 
+<details> 
+<summary>More Info</summary> 
+ <ul> 
+  <li> plugins here </li> 
+ </ul>
+</details> 
+
+##timeonapp-sm 
+### What is timeonapp-sm? 
+ * fill in here 
+<details> 
+<summary>More Info</summary> 
+ <ul> 
+  <li> plugins here </li> 
+ </ul>
+</details> 
+
+##timeonapp-social 
+### What is timeonapp-social? 
+ * fill in here 
+<details> 
+<summary>More Info</summary> 
+ <ul> 
+  <li> plugins here </li> 
+ </ul>
+</details> 
+
+##timeonapp-para 
+### What is timeonapp-para? 
+ * fill in here 
+<details> 
+<summary>More Info</summary> 
+ <ul> 
+  <li> plugins here </li> 
+ </ul>
+</details> 
+
+##dailyphoneuse-sr 
+### What is dailyphoneuse-sr? 
+ * fill in here 
+<details> 
+<summary>More Info</summary> 
+ <ul> 
+  <li> plugins here </li> 
+ </ul>
+</details> 
