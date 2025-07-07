@@ -4,7 +4,8 @@
  * What is SSM - 
 <details>
  <summary>SSM variable</summary> 
-  <li> 
+  <li><a href="https://link.springer.com/article/10.3758/s13423-016-1011-z">MTES variable link</a></li>
+
 
 
 ## SC = Self Control 
